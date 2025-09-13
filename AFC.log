@@ -1,0 +1,92 @@
+21:51:33 =============== Log rollover at Fri Sep 12 21:51:33 2025 ===============
+21:51:33 176203.977 DEBUG: Resetting failures
+21:51:38 176208.978 DEBUG: In print: True, Filename: FalxPlungerRelease_PLA_1h14m.gcode
+21:51:38 176208.980 DEBUG: Filament change count metadata not found for file:FalxPlungerRelease_PLA_1h14m.gcode
+21:51:38 176208.981 Total number of toolchanges set to 0
+22:01:55 176825.374 DEBUG: CHANGE_TOOL: cmd-T0
+22:01:55 176825.374 DEBUG: Saving position [20.0, 35.0, 5.055197749011639, 117333.62663993644] Base position: [0.0, 0.0, 0.06, 117355.59941993644] last_gcode_position: [20.0, 35.0, 5.06, 117333.62663993644] homing_position: [0.0, 0.0, 0.06, 0.0] speed: 120.0 speed_factor: 0.016666666666666666 absolute_coord: True absolute_extrude: True extrude_factor: 1.0
+22:01:55 176825.375 Tool Change - None -> lane1
+22:01:55 176825.375 Loading lane1
+22:01:55 176825.375 DEBUG: TOOL_LOAD: check absolute mode, POS:Position: [20.0, 35.0, 5.055197749011639, 117333.62663993644] base_position: [0.0, 0.0, 0.06, 117355.59941993644] last_position: [20.0, 35.0, 5.06, 117333.62663993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:00 176830.412 DEBUG: Filament loaded to hub (Δt:5.037s, t:5.037)
+22:02:12 176842.183 DEBUG: Filament loaded to pre-sensor (Δt:11.772s, t:16.809)
+22:02:12 176842.184 DEBUG: Filament loaded to nozzle (Δt:0.001s, t:16.810)
+22:02:26 176856.965 DEBUG: TOOL_LOAD: After poop (Δt:14.781s, t:31.590)
+22:02:26 176856.965 DEBUG: Position: [5.0, 280.0, 32.66476241378008, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [5.0, 280.0, 32.660000000000004, 117430.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:31 176861.327 DEBUG: TOOL_LOAD: After first wipe (Δt:4.362s, t:35.953)
+22:02:31 176861.328 DEBUG: Position: [57.0, 301.0, 37.67773487836524, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [57.0, 301.0, 37.660000000000004, 117430.73763993644] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:34 176864.493 DEBUG: TOOL_LOAD: After kick (Δt:3.166s, t:39.118)
+22:02:34 176864.493 DEBUG: Position: [0.0, 290.0, 10.064762413780082, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [0.0, 290.0, 10.06, 117430.73763993644] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:38 176868.342 DEBUG: TOOL_LOAD: After second wipe (Δt:3.849s, t:42.967)
+22:02:38 176868.342 DEBUG: Position: [57.0, 301.0, 15.07773487836524, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [57.0, 301.0, 15.06, 117430.73763993644] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:38 176868.344 lane1 is now loaded in toolhead t:42.969
+22:02:38 176868.378 DEBUG: Restoring Position [20.0, 35.0, 5.055197749011639, 117333.62663993644] Base position: [0.0, 0.0, 0.06, 117355.59941993644] last_gcode_position: [20.0, 35.0, 5.06, 117333.62663993644] homing_position: [0.0, 0.0, 0.06, 0.0] speed: 120.0 speed_factor: 0.016666666666666666 absolute_coord: True absolute_extrude: True extrude_factor: 1.0
+22:02:38 176868.378 DEBUG: Resume initial pos: Position: [57.0, 301.0, 15.07773487836524, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [57.0, 301.0, 15.06, 117430.73763993644] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:38 176868.531 DEBUG: move_z_pos(restore_pos): Position: [57.0, 301.0, 10.077734878365238, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [57.0, 301.0, 10.059999999999999, 117430.73763993644] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:38 176868.897 DEBUG: Resume prev xy: Position: [20.0, 35.0, 10.055197749011638, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117427.71041993644] last_position: [20.0, 35.0, 10.059999999999999, 117430.73763993644] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:39 176869.263 DEBUG: Resume final z, Error State: False, Is Paused False, Position_saved True, in toolchange: True, POS: Position: [20.0, 35.0, 5.055197749011639, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117452.71041993644] last_position: [20.0, 35.0, 5.06, 117430.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:39 176869.263 Total change time: t:43.888
+22:02:39 176869.288 DEBUG: Final Change Tool: Error State: False, Is Paused False, Position_saved False, in toolchange: False, POS: Position: [20.0, 35.0, 5.055197749011639, 117430.73763993644] base_position: [0.0, 0.0, 0.06, 117452.71041993644] last_position: [20.0, 35.0, 5.06, 117430.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:02:59 176889.975 DEBUG: CHANGE_TOOL: cmd-T1 PURGE_LENGTH=0
+22:02:59 176889.975 DEBUG: Saving position [200.0, 4.0, 0.4541695886390048, 117450.73763993644] Base position: [0.0, 0.0, 0.06, 117452.71041993644] last_gcode_position: [200.0, 4.0, 0.46, 117450.73763993644] homing_position: [0.0, 0.0, 0.06, 0.0] speed: 16.666666666666668 speed_factor: 0.016666666666666666 absolute_coord: True absolute_extrude: False extrude_factor: 1.0
+22:02:59 176889.975 Tool Change - lane1 -> lane2
+22:02:59 176889.975 Unloading lane1
+22:02:59 176889.976 DEBUG: TOOL_UNLOAD: check absolute mode, POS:Position: [200.0, 4.0, 0.4541695886390048, 117450.73763993644] base_position: [0.0, 0.0, 0.06, 117452.71041993644] last_position: [200.0, 4.0, 0.46, 117450.73763993644] speed: 16.666666666666668 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: False
+22:02:59 176889.976 DEBUG: Printer extruder not in absolute mode, setting to absolute mode
+22:02:59 176889.976 DEBUG: TOOL_UNLOAD quick pull: Position: [200.0, 4.0, 0.4541695886390048, 117448.73763993644] base_position: [0.0, 0.0, 0.06, 117452.71041993644] last_position: [200.0, 4.0, 0.46, 117448.73763993644] speed: 16.666666666666668 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:08 176898.497 DEBUG: move_z_pos(Tool_Unload quick pull): Position: [200.0, 4.0, 5.4541695886390045, 117448.73763993644] base_position: [0.0, 0.0, 0.06, 117452.71041993644] last_position: [200.0, 4.0, 5.46, 117448.73763993644] speed: 16.666666666666668 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:08 176898.497 Rotation distance reset : 4.6500
+22:03:13 176903.157 DEBUG: TOOL_UNLOAD: After cut (Δt:13.182s, t:13.182)
+22:03:13 176903.157 DEBUG: Position: [17.0, 50.0, 5.447907663844757, 117422.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [17.0, 50.0, 5.46, 117422.73763993644] speed: 16.666666666666668 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:13 176903.986 DEBUG: TOOL_UNLOAD: After park (Δt:0.829s, t:14.011)
+22:03:13 176903.987 DEBUG: Position: [20.0, 35.0, 5.503105412856396, 117422.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 35.0, 5.507907663844756, 117422.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:21 176911.084 DEBUG: Sensor move after Position: [20.0, 35.0, 5.503105412856396, 117302.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 35.0, 5.507907663844756, 117302.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:21 176911.084 DEBUG: Unloaded from toolhead (Δt:7.098s, t:21.109)
+22:03:21 176911.086 DEBUG: Tool sensor after extruder move done (Δt:0.001s, t:21.111)
+22:03:32 176922.278 DEBUG: Long retract done (Δt:11.192s, t:32.303)
+22:03:32 176922.279 DEBUG: Hub cleared (Δt:0.001s, t:32.304)
+22:03:33 176923.304 Lane lane1 unload done t:33.329
+22:03:33 176923.315 ERROR: TOOL_LOAD: lane2 Current lane not loaded, LOAD TRIGGER NOT TRIGGERED
+22:03:33 176923.316 ERROR: TOOL_LOAD: ||==>--||----||-----||
+22:03:33 176923.316 ERROR: TOOL_LOAD: TRG   LOAD   HUB   TOOL
+22:03:33 176923.316 ERROR: TOOL_LOAD: Please load lane before continuing.
+22:03:33 176923.316 ERROR: TOOL_LOAD: Once issue is resolved please manually load lane2 with T1 macro and click resume to continue printing.
+22:03:33 176923.316 DEBUG: Not Saving In a toolchange, Error State: False, Is Paused False, Position_saved True, in toolchange: True, POS: Position: [20.0, 35.0, 5.503105412856396, 117297.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 35.0, 5.507907663844756, 117297.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:33 176923.316 PAUSING
+22:03:33 176923.316 DEBUG: AFC_PAUSE: Pausing
+22:03:33 176923.316 DEBUG: Not Saving In a toolchange, Error State: True, Is Paused False, Position_saved True, in toolchange: True, POS: Position: [20.0, 35.0, 5.503105412856396, 117297.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 35.0, 5.507907663844756, 117297.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:33 176923.316 DEBUG: AFC_PAUSE: check absolute mode, POS:Position: [20.0, 35.0, 5.503105412856396, 117297.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 35.0, 5.507907663844756, 117297.73763993644] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:33 176923.316 DEBUG: AFC_PAUSE: not moving in z cur_pos:[20.0, 35.0, 5.507907663844756, 117297.73763993644] move_z_pos:5.46
+22:03:33 176923.323 DEBUG: PAUSE-Error State: True, Is Paused True, Position_saved True, in toolchange: True
+22:03:33 176923.324 DEBUG: After User Pause
+22:03:33 176923.324 DEBUG: Position: [20.0, 20.0, 7.503105412856396, 117296.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 20.0, 7.507907663844756, 117296.73763993644] speed: 100.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:03:33 176923.341 DEBUG: Final Change Tool: Error State: True, Is Paused True, Position_saved True, in toolchange: True, POS: Position: [20.0, 20.0, 7.503105412856396, 117296.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 20.0, 7.507907663844756, 117296.73763993644] speed: 100.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:04:43 176993.351 DEBUG: CHANGE_TOOL: cmd-CHANGE_TOOL LANE=lane2
+22:04:43 176993.352 DEBUG: Not Saving In a toolchange, Error State: True, Is Paused True, Position_saved True, in toolchange: True, POS: Position: [20.0, 20.0, 7.503105412856396, 117296.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 20.0, 7.507907663844756, 117296.73763993644] speed: 100.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:04:43 176993.352 Tool Change - None -> lane2
+22:04:43 176993.352 Loading lane2
+22:04:43 176993.352 DEBUG: TOOL_LOAD: check absolute mode, POS:Position: [20.0, 20.0, 7.503105412856396, 117296.73763993644] base_position: [0.0, 0.0, 0.06, 117426.71041993644] last_position: [20.0, 20.0, 7.507907663844756, 117296.73763993644] speed: 100.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:04:43 176993.355 Setting extruder temperature to 235.0 and waiting for extruder to reach temperature
+22:05:04 177014.361 DEBUG: Done heating toolhead (Δt:21.009s, t:21.009)
+22:05:12 177022.919 DEBUG: Filament loaded to hub (Δt:8.558s, t:29.567)
+22:05:23 177033.887 DEBUG: Filament loaded to pre-sensor (Δt:10.968s, t:40.535)
+22:05:23 177033.888 DEBUG: Filament loaded to nozzle (Δt:0.001s, t:40.536)
+22:05:38 177048.973 DEBUG: TOOL_LOAD: After poop (Δt:15.085s, t:55.621)
+22:05:38 177048.973 DEBUG: Position: [5.0, 280.0, 32.66476241378008, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [5.0, 280.0, 32.660000000000004, 117393.84863993645] speed: 100.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:05:43 177053.335 DEBUG: TOOL_LOAD: After first wipe (Δt:4.362s, t:59.983)
+22:05:43 177053.335 DEBUG: Position: [57.0, 301.0, 37.67773487836524, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [57.0, 301.0, 37.660000000000004, 117393.84863993645] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:05:46 177056.500 DEBUG: TOOL_LOAD: After kick (Δt:3.165s, t:63.148)
+22:05:46 177056.500 DEBUG: Position: [0.0, 290.0, 10.064762413780082, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [0.0, 290.0, 10.06, 117393.84863993645] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:05:50 177060.349 DEBUG: TOOL_LOAD: After second wipe (Δt:3.849s, t:66.998)
+22:05:50 177060.350 DEBUG: Position: [57.0, 301.0, 15.07773487836524, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [57.0, 301.0, 15.06, 117393.84863993645] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:05:50 177060.351 lane2 is now loaded in toolhead t:66.999
+22:05:50 177060.394 DEBUG: Final Change Tool: Error State: True, Is Paused True, Position_saved True, in toolchange: True, POS: Position: [57.0, 301.0, 15.07773487836524, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [57.0, 301.0, 15.06, 117393.84863993645] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:06:32 177102.464 DEBUG: AFC_RESUME: check absolute mode, POS:Position: [57.0, 301.0, 15.07773487836524, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [57.0, 301.0, 15.06, 117393.84863993645] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:06:32 177102.464 DEBUG: AFC_RESUME: not moving in z cur_pos:[57.0, 301.0, 15.06, 117393.84863993645] move_z_pos:5.46
+22:06:32 177102.464 DEBUG: AFC_RESUME: Before User Restore
+22:06:32 177102.464 DEBUG: Position: [57.0, 301.0, 15.07773487836524, 117393.84863993645] base_position: [0.0, 0.0, 0.06, 117498.82141993644] last_position: [57.0, 301.0, 15.06, 117393.84863993645] speed: 30.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:06:32 177102.470 DEBUG: Restoring Position [200.0, 4.0, 0.4541695886390048, 117450.73763993644] Base position: [0.0, 0.0, 0.06, 117452.71041993644] last_gcode_position: [200.0, 4.0, 0.46, 117450.73763993644] homing_position: [0.0, 0.0, 0.06, 0.0] speed: 16.666666666666668 speed_factor: 0.016666666666666666 absolute_coord: True absolute_extrude: False extrude_factor: 1.0
+22:06:32 177102.470 DEBUG: Resume initial pos: Position: [20.0, 35.0, 5.503105412856396, 117394.84863993645] base_position: [0.0, 0.0, 0.06, 117523.82141993644] last_position: [20.0, 35.0, 5.507907663844756, 117394.84863993645] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:06:33 177103.484 DEBUG: Resume prev xy: Position: [200.0, 4.0, 5.502077252483761, 117394.84863993645] base_position: [0.0, 0.0, 0.06, 117523.82141993644] last_position: [200.0, 4.0, 5.507907663844756, 117394.84863993645] speed: 120.0 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: True
+22:06:33 177103.883 DEBUG: Resume final z, Error State: False, Is Paused False, Position_saved True, in toolchange: False, POS: Position: [200.0, 4.0, 0.4541695886390048, 117394.84863993645] base_position: [0.0, 0.0, 0.06, 117396.82141993644] last_position: [200.0, 4.0, 0.46, 117394.84863993645] speed: 16.666666666666668 speed_factor: 0.016666666666666666 extrude_factor: 1.0 absolute_coord: True absolute_extrude: False
+22:06:33 177103.883 DEBUG: RESUME-Error State: False, Is Paused False, Position_saved False, in toolchange: False
